@@ -1,7 +1,7 @@
 .work-heading,.work-filters,.work-name{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .work-heading{margin-bottom:38px;gap:24px}
 .work-filters{gap:6px}
-.work-filters button{border:1px solid #bac2be;padding:10px 17px;border-radius:30px;font-size:14px;font-weight:650}
+.work-filters button{border:1px solid #bac2be;padding:10px 17px;border-radius:5px;font-size:14px;font-weight:650}
 .work-filters [aria-pressed=true],.work-filters button:hover,.work-content a{background:var(--ink);color:white}
 .work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:50px 32px}
 .work-item button{text-align:left;display:block;width:100%}
@@ -16,7 +16,7 @@
 .work-dialog::backdrop{background:#030b11bb}
 html:has(dialog[open]){overflow:hidden}
 .work-dialog form{position:sticky;top:0;height:0;display:flex;justify-content:flex-end}
-.work-dialog form button{margin:14px;width:46px;height:46px;color:white;background:var(--ink);border-radius:50%;font-size:27px}
+.work-dialog form button{margin:14px;width:46px;height:46px;color:white;background:var(--ink);border-radius:6px;font-size:27px}
 .work-content{padding:clamp(22px,4vw,48px)}
 .work-content h3{font-size:clamp(30px,4vw,55px);margin:14px 0 24px}
 .work-content img{width:100%;border-radius:10px}
@@ -27,3 +27,4 @@ html:has(dialog[open]){overflow:hidden}
 .work-skills{font-weight:700}
 @media(max-width:700px){.work-grid{grid-template-columns:1fr;gap:34px}.work-filters button{padding:10px 13px;font-size:13px}.work-cover{margin-bottom:12px}}
 @media(prefers-reduced-motion:no-preference){.work-cover img{transition:transform .55s ease}.work-item button:hover img{transform:scale(1.035)}}
+.work-games,.work-content a{border:1px solid var(--ink);padding:10px 14px;border-radius:6px;font-weight:700}

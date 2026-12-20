@@ -12,7 +12,7 @@ const projects = [
       'Alliance Pro Net accompagne les professionnels de Strasbourg et des environs. Le site devait aider chaque visiteur à repérer les prestations adaptées à ses locaux.',
       'J’ai retravaillé l’identité visuelle autour de l’ancrage alsacien de l’entreprise. J’ai ensuite organisé les prestations et intégré les animations qui accompagnent la navigation.',
     ],
-    skills: 'Identité visuelle · Conception et développement web',
+    skills: 'Identité visuelle — Conception et développement web',
     links: [
       ['Visiter le site', 'https://alliancepronet.fr/'],
       ['Présentation sur LinkedIn', 'https://www.linkedin.com/feed/update/urn:li:activity:7517984998063534080/'],
@@ -30,7 +30,7 @@ const projects = [
       'Pendant mon stage, j’ai conçu la base de données et développé le portail en C#. J’ai automatisé la synchronisation quotidienne entre SQL Server et Azure SQL avec Azure Data Factory.',
       'Après le déploiement sous IIS, j’ai testé le portail avec les utilisateurs et rédigé leur guide de prise en main.',
     ],
-    skills: 'ASP.NET Core MVC · C# · SQL Server · Azure Data Factory · IIS',
+    skills: 'ASP.NET Core MVC — C# — SQL Server — Azure Data Factory — IIS',
   },
   {
     name: 'Korsa',
@@ -43,7 +43,7 @@ const projects = [
       'J’ai conçu Korsa autour des trois personnes qui suivent une leçon de conduite. La direction planifie les séances, le moniteur rédige son compte rendu et l’élève suit sa progression.',
       'J’ai adapté les vues et les droits d’accès à chaque rôle. La plateforme propose aussi une aide à la rédaction des rapports et des quiz de code de la route.',
     ],
-    skills: 'Next.js · TypeScript · Supabase · PostgreSQL',
+    skills: 'Next.js — TypeScript — Supabase — PostgreSQL',
     detail: ['korsa-planning.png', 'Planning des leçons dans Korsa'],
     links: [['Essayer Korsa', 'https://korsaweb.vercel.app/']],
   },
@@ -58,12 +58,12 @@ const projects = [
       'L’opérateur scanne la destination, vérifie les articles et valide le mouvement. L’ERP enregistre l’opération et un récapitulatif peut être imprimé.',
       'Chez Lingenheld, j’ai participé au déploiement des terminaux, contrôlé leur rattachement au bon magasin et vérifié les accès des utilisateurs. J’ai ensuite testé les scans en conditions réelles.',
     ],
-    skills: 'Microsoft Dynamics NAV · Configuration des terminaux · Recette fonctionnelle',
+    skills: 'Microsoft Dynamics NAV — Configuration des terminaux — Recette fonctionnelle',
   },
   {
     name: 'NovaMind RH',
     category: 'Web',
-    field: 'Recrutement · En cours',
+    field: 'Recrutement — En cours',
     image: 'novamind.jpg',
     alt: 'Vue des recrutements en cours dans NovaMind RH',
     description: 'Le suivi d’une candidature, du premier CV à l’arrivée dans l’équipe.',
@@ -71,7 +71,7 @@ const projects = [
       'Dans NovaMind RH, le recruteur publie une offre, consulte les dossiers reçus et programme les entretiens. Un tableau regroupe les candidatures par étape pour repérer les prochaines actions.',
       'Je développe cette application avec une interface Next.js, une API Spring Boot et une base PostgreSQL. Le suivi se prolonge après le recrutement avec la préparation de l’arrivée du collaborateur.',
     ],
-    skills: 'Next.js · Spring Boot · PostgreSQL',
+    skills: 'Next.js — Spring Boot — PostgreSQL',
     detail: ['novamind-pipeline.png', 'Suivi des candidatures par étape'],
   },
   {
@@ -85,7 +85,7 @@ const projects = [
       'J’ai construit les niveaux autour de changements de gravité. Pour progresser, le joueur doit apprendre à se déplacer entre les plateformes avant d’affronter les boss.',
       'J’ai pris en charge la conception des niveaux, la programmation en C# sous Unity, les tests sur Android, la publication sur Google Play et les mises à jour.',
     ],
-    skills: 'Unity · C# · Android',
+    skills: 'Unity — C# — Android',
     detail: ['lost-friends-forest.png', 'Niveau de la forêt dans In Another Story'],
     links: [['Voir sur Google Play', 'https://play.google.com/store/apps/details?id=com.YonbiDev.InAnotherStory&hl=fr']],
   },
@@ -97,7 +97,7 @@ function card(project, index) {
       <button type="button" aria-haspopup="dialog" aria-label="Découvrir ${project.name}" data-project="${index}">
         <span class="work-cover"><img src="/gallery/${project.image}" loading="lazy" alt="${project.alt}"></span>
         <span class="work-field">${project.field}</span>
-        <span class="work-name">${project.name} <span aria-hidden="true">↗</span></span>
+        <span class="work-name">${project.name}</span>
       </button>
       <p>${project.description}</p>
     </article>`
@@ -113,7 +113,7 @@ function openProject(dialog, project) {
     <p class="work-skills">${project.skills}</p>
     ${image ? `<img src="/projects/${image}" alt="${alt}" loading="lazy">` : ''}
     ${(project.links ?? []).map(([title, url]) =>
-      `<a href="${url}" rel="noopener" target="_blank">${title} ↗</a>`).join('')}`
+      `<a href="${url}" rel="noopener" target="_blank">${title}</a>`).join('')}`
   dialog.showModal()
   dialog.scrollTop = 0
 }
@@ -130,7 +130,7 @@ export function mountProjects(element) {
         </div>
       </div>
       <div class="work-grid">${projects.map(card).join('')}</div>
-      <a class="work-games" id="jouer" href="https://benamara.vercel.app/projects" target="_blank" rel="noopener">Voir mon portfolio de jeux ↗</a>
+      <a class="work-games" id="jouer" href="https://benamara.vercel.app/projects" target="_blank" rel="noopener">Voir mon portfolio de jeux</a>
     </div>
     <dialog class="work-dialog" aria-labelledby="work-title">
       <form method="dialog"><button autofocus aria-label="Fermer la fiche">×</button></form>

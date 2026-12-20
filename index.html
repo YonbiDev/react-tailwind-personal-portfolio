@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1114">
+  <meta name="theme-color" content="#f2f4f7">
   <title>Fouad Benamara — Développeur C#/.NET et applications métier à Strasbourg</title>
   <meta name="description" content="Développeur C#/.NET à Strasbourg, je travaille sur Microsoft Dynamics NAV et Business Central. Découvrez mes applications métier, mes sites et mes jeux.">
   <meta property="og:title" content="Fouad Benamara — Applications métier, web et jeux">
-  <meta property="og:image" content="https://fouad-benamara.vercel.app/gallery/reel.webp">
+  <meta property="og:image" content="https://fouad-benamara.vercel.app/gallery/alliance.webp">
   <link rel="icon" href="/profile-photo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" crossorigin href="https://fonts.gstatic.com">
@@ -24,30 +24,41 @@
       <a href="#projets">Projets</a><a href="#metier">ERP</a>
       <a href="#parcours">Parcours</a><a href="#distinction">Distinction</a>
     </nav>
-    <a class="talk" href="#contact">Contact ↗</a>
+    <a class="talk" href="#contact">Prendre rendez-vous</a>
   </div>
 </header>
 <main>
-  <section class="hero">
-    <video muted loop playsinline preload="none" poster="/gallery/reel.webp" aria-hidden="true"></video>
-    <div class="wrap intro">
-      <p class="location"><span></span> Strasbourg, France</p>
-      <h1>Fouad<br>Benamara<span>.</span></h1>
-      <h2>Développeur C#/.NET &amp; ERP</h2>
-      <p class="statement">Chez Lingenheld, je connecte les outils de terrain à Microsoft Dynamics et j’accompagne les équipes dans leur passage à Business Central.</p>
-      <div class="actions"><a class="pill" href="#projets">Voir mes projets ↓</a>
-      <a href="/Fouad_Benamara_CV.pdf" target="_blank" rel="noopener">Mon CV (PDF) ↗</a></div>
+  <section class="hero wrap" aria-labelledby="titre">
+    <div class="intro">
+      <p class="location">Strasbourg, France</p>
+      <h1 id="titre">Je suis Fouad<br>Benamara</h1>
+      <h2>Développeur C#/.NET et ERP</h2>
+      <p class="statement">Chez Lingenheld, je relie les outils de terrain à Microsoft Dynamics et j’accompagne les équipes dans leur passage à Business Central.</p>
+      <div class="actions">
+        <a class="action-primary" href="#projets">Voir mes projets</a>
+        <a class="under" href="/Fouad_Benamara_CV.pdf">Mon CV</a>
+      </div>
     </div>
-    <button class="motion" hidden>Lire la vidéo</button>
+    <div class="hero-media">
+      <a class="featured" href="#projets">
+        <img src="/gallery/alliance.webp" alt="Aperçu du site Alliance Pro Net">
+        <span><strong>Alliance Pro Net</strong><small>Refonte du site web</small></span>
+      </a>
+      <img class="hero-portrait" src="/profile-photo.jpg" alt="Portrait de Fouad Benamara">
+      <div class="collaborations">
+        <h2>J’ai travaillé avec</h2>
+        <ul><li>LINGENHELD Groupe</li><li>Roval Cosmétique</li><li>Alliance Pro Net</li></ul>
+      </div>
+    </div>
   </section>
   <section id="projets" aria-label="Projets"></section>
-  <section id="metier" class="dark">
+  <section id="metier" class="erp">
     <div class="wrap split">
       <div><p class="kicker">LINGENHELD Groupe</p>
-      <h2>Du terrain<br>à l’ERP<span>.</span></h2>
+      <h2>Du terrain<br>à l’ERP</h2>
       <p>Un mouvement de stock commence avec un geste. Je vérifie avec les utilisateurs que le bon article arrive au bon emplacement dans l’ERP.</p></div>
       <div class="cases">
-        <details open><summary>Stock et terminaux de scan</summary><p>J’ai configuré les terminaux, associé les utilisateurs à leur magasin dans Dynamics NAV et testé les mouvements en conditions réelles.</p><div class="sample" id="scan"><small>Exemple fictif · Article 1000</small><strong>11 → 12 pièces</strong>Emplacement A-01</div></details>
+        <details open><summary>Stock et terminaux de scan</summary><p>J’ai configuré les terminaux, associé les utilisateurs à leur magasin dans Dynamics NAV et testé les mouvements en conditions réelles.</p><div class="sample" id="scan"><small>Exemple fictif — Article 1000</small><strong>11 → 12 pièces</strong>Emplacement A-01</div></details>
         <details><summary>Développement C/AL et C#</summary><p>Dans Dynamics NAV, je corrige les règles métier en C/AL. En C# et .NET, je développe des outils qui communiquent avec l’ERP.</p></details>
         <details><summary>Intégrations et factures</summary><p>Quand un échange échoue, je recherche les données manquantes, corrige la cause avec l’équipe concernée et vérifie la reprise du flux.</p></details>
         <details><summary>Circuits d’approbation</summary><p>Avec les équipes métier, je définis qui valide les commandes, puis je teste le parcours de la demande jusqu’à son approbation.</p></details>
@@ -56,27 +67,42 @@
     </div>
   </section>
   <section id="parcours" class="wrap split history">
-    <div><img class="portrait" src="/profile-photo.jpg" loading="lazy" alt="Fouad Benamara"><h2>Parcours<span>.</span></h2>
-      <a class="under" href="/Fouad_Benamara_CV.pdf" download>Télécharger mon CV ↓</a></div>
+    <div><h2>Parcours</h2>
+      <a class="under" href="/Fouad_Benamara_CV.pdf" download>Télécharger mon CV</a></div>
     <div>
-      <article><small>Depuis septembre 2026 · CDI</small><h3>Chargé des applications métier / ERP</h3><p>LINGENHELD Groupe, Strasbourg · Microsoft Dynamics, intégration et support utilisateur.</p></article>
-      <article><small>2024 – 2026 · Alternance</small><h3>Assistant chef de projet ERP</h3><p>LINGENHELD Groupe · Migration NAV, digitalisation des notes de frais et déploiement mobile avec Intune.</p><p>Master MIAGE, Université de Haute-Alsace.</p></article>
-      <article><small>Mai – août 2024 · Stage</small><h3>Développeur .NET chez Roval</h3><p>Portail de traçabilité, SQL Server, Azure Data Factory et déploiement sous IIS.</p></article>
-      <article><small>2021 – 2023 · Freelance</small><h3>Développeur Unity</h3><p>Conception de jeux mobiles en C# et publication sur Google Play.</p></article>
+      <article><small>Depuis septembre 2026 — CDI</small><h3>Chargé des applications métier / ERP</h3><p>LINGENHELD Groupe, Strasbourg — Microsoft Dynamics, intégration et support utilisateur.</p></article>
+      <article><small>2024 – 2026 — Alternance</small><h3>Assistant chef de projet ERP</h3><p>LINGENHELD Groupe — Migration NAV, digitalisation des notes de frais et déploiement mobile avec Intune.</p><p>Master MIAGE, Université de Haute-Alsace.</p></article>
+      <article><small>Mai – août 2024 — Stage</small><h3>Développeur .NET chez Roval</h3><p>Portail de traçabilité, SQL Server, Azure Data Factory et déploiement sous IIS.</p></article>
+      <article><small>2021 – 2023 — Freelance</small><h3>Développeur Unity</h3><p>Conception de jeux mobiles en C# et publication sur Google Play.</p></article>
     </div>
   </section>
   <aside class="award wrap" id="distinction">
     <img src="/gallery/dream.jpg" loading="lazy" alt="Guardians of Dreamland, jeu de défense en 3D">
-    <div><p class="kicker"><span class="medal" aria-hidden="true">★</span> Games on Web 2025</p>
+    <div><p class="kicker">Games on Web 2025</p>
       <h2>Prix coup de cœur<br>nouvel entrant</h2>
       <p>J’ai représenté l’Université de Haute-Alsace avec Guardians of Dreamland, inscrit au palmarès sous le nom Dreamland Defender.</p>
-      <div class="links"><a href="https://ds4h.univ-cotedazur.fr/remise-des-prix-games-on-web-2025-des-jeux-de-reve">Palmarès ↗</a><a href="https://www.linkedin.com/posts/cgi_wearecgi-gamesonweb2025-cgirecrute-activity-7344017361475178497-fiq0">CGI ↗</a><a href="https://yonbidev.github.io/Dreamland/">Jouer ↗</a><a href="https://github.com/YonbiDev/Dreamland">Code ↗</a></div>
+      <div class="links"><a href="https://ds4h.univ-cotedazur.fr/remise-des-prix-games-on-web-2025-des-jeux-de-reve">Palmarès</a><a href="https://www.linkedin.com/posts/cgi_wearecgi-gamesonweb2025-cgirecrute-activity-7344017361475178497-fiq0">CGI</a><a href="https://yonbidev.github.io/Dreamland/">Jouer</a><a href="https://github.com/YonbiDev/Dreamland">Code</a></div>
     </div>
   </aside>
 </main>
-<footer class="dark" id="contact"><div class="wrap">
-  <h2>Parlons de votre projet<span>.</span></h2>
-  <a class="email" href="mailto:fouad.benamara06@gmail.com">fouad.benamara06@gmail.com ↗</a>
-  <div class="links"><button id="copy" aria-live="polite">Copier l’adresse</button><a href="https://www.linkedin.com/in/fouad-benamara/">LinkedIn ↗</a><a href="https://github.com/YonbiDev">GitHub ↗</a><a href="#top">Retour en haut ↑</a></div>
+<footer id="contact"><div class="wrap contact-grid">
+  <div>
+    <h2>On en parle ?</h2>
+    <p>Pour un projet, une question sur Dynamics ou une opportunité, écris-moi ou propose un créneau.</p>
+    <div class="links"><a class="email" href="mailto:fouad.benamara06@gmail.com">fouad.benamara06@gmail.com</a>
+    <a href="https://www.linkedin.com/in/fouad-benamara/">LinkedIn</a><a href="https://github.com/YonbiDev">GitHub</a></div>
+    <details class="reel"><summary>Voir la vidéo de mes projets</summary><video controls playsinline preload="none" poster="/gallery/reel.webp" src="/gallery/reel.mp4" aria-label="Montage vidéo muet des projets"></video></details>
+  </div>
+  <form id="booking" aria-labelledby="booking-title">
+    <h3 id="booking-title">Demander un rendez-vous</h3>
+    <p>Propose un créneau, heure de Paris. Je te répondrai par e-mail pour le confirmer.</p>
+    <label>Nom <input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>E-mail <input name="email" type="email" autocomplete="email" required maxlength="150"></label>
+    <div class="booking-slot"><label>Date proposée <input name="date" type="date" required></label>
+    <label>Heure proposée <input name="time" type="time" required></label></div>
+    <label>Sujet du rendez-vous <textarea name="topic" rows="2" required maxlength="500"></textarea></label>
+    <button class="action-primary" type="submit">Préparer l’e-mail</button>
+    <p class="booking-status" aria-live="polite"></p>
+  </form>
 </div></footer>
 </body></html>
