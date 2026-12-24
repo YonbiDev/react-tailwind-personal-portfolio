@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fouad-benamara.vercel.app/sitemap.xml
