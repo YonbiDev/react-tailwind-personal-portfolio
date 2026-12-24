@@ -4331,7 +4331,7 @@ body #automatisation .ai-intro{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1
 @keyframes ai-signal{0%,100%{opacity:.7;box-shadow:0 0 5px #618aff44}50%{opacity:1;box-shadow:0 0 17px #618affaa}}
 @keyframes ai-travel{0%{transform:translateY(-13px);opacity:0}28%{opacity:1}72%{opacity:1}100%{transform:translateY(13px);opacity:0}}
 .ai-visual-foot{display:flex;gap:9px;align-items:baseline;color:#a5b8df;font-size:.76rem;line-height:1.5;margin-top:22px}
-.ai-visual-foot span{color:#abc3ff;font-size:1.04rem}
+.ai-visual-foot svg{flex:none;color:#abc3ff;align-self:center}
 .ai-practices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #8199cb33;margin-top:clamp(48px,7vw,86px)}
 .ai-practices article{min-width:0;display:grid;grid-template-columns:auto 1fr;gap:13px;padding:25px clamp(15px,2.6vw,34px) 4px 0}
 .ai-practices article+article{border-left:1px solid #8199cb33;padding-left:clamp(15px,2.6vw,34px)}
@@ -4711,7 +4711,7 @@ body #automatisation .ai-tag{padding:0;background:none;color:#b8caff;font-size:.
           <div class="ai-connector" aria-hidden="true"><i></i></div>
           <div class="ai-node"><span class="ai-node-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="20" rx="6"/><path d="m11 16 4 4 7-8"/></svg></span><div><small>03 / Apporter</small><strong>Une solution utile</strong></div></div>
         </div>
-        <div class="ai-visual-foot"><span aria-hidden="true">↳</span> La technologie au service des utilisateurs.</div>
+        <div class="ai-visual-foot"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v6a2 2 0 0 0 2 2h7m-3-3 3 3-3 3"/></svg> La technologie au service des utilisateurs.</div>
       </div>
     </div>
     <div class="ai-practices" aria-label="Outils et expérimentations" data-reveal="up">
@@ -5501,7 +5501,7 @@ function finishSheetClose(){
     catch(e){lastFocus.focus()}
   }
 }
-function openSheet(key,sourceCard){
+function openSheet(key,sourceCard,trigger){
   var d=DETAILS[key];if(!d)return;
   clearTimeout(sheetCloseTimer);
   sheetClosing=false;sheetCloseDone=true;
@@ -5525,7 +5525,7 @@ function openSheet(key,sourceCard){
     var ext=l[1].indexOf("http")===0;
     return '<a class="btn'+(i?" ghost":"")+'" href="'+l[1]+'"'+(ext?' target="_blank" rel="noopener"':' data-close-sheet')+'>'+l[0]+'</a>';
   }).join("")+'</div>';
-  lastFocus=document.activeElement;
+  lastFocus=trigger||(sourceCard&&sourceCard.contains(document.activeElement)?document.activeElement:stage);
   var wasHidden=sheet.hidden;
   sheetIn.innerHTML=html;sheet.hidden=false;sheet.scrollTop=0;
   syncDialogInert("sheet");
@@ -5546,7 +5546,7 @@ function closeSheet(){
   sheetCloseTimer=setTimeout(finishSheetClose,reduced?0:180);
 }
 document.querySelectorAll("[data-open]").forEach(function(btn){
-  btn.addEventListener("click",function(){openSheet(btn.getAttribute("data-open"),btn.closest("[data-card]"))});
+  btn.addEventListener("click",function(){openSheet(btn.getAttribute("data-open"),btn.closest("[data-card]"),btn)});
 });
 document.getElementById("sheet-close").addEventListener("click",closeSheet);
 sheetBack.addEventListener("click",closeSheet);
