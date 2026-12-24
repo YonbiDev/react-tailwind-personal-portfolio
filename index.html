@@ -4375,6 +4375,38 @@ body #automatisation .ai-dialog-title{font-family:"Plus Jakarta Sans",system-ui,
 @keyframes ai-backdrop-in{from{opacity:0}to{opacity:1}}
 @media(max-width:899px){.ai-quote .ai-thesis{max-width:24ch}.ai-quote{padding-top:17px}}
 @media(max-width:520px){body #automatisation .ai-heading{margin-bottom:13px}.ai-quote::before{font-size:6.5rem;top:-25px;left:-5px}.ai-quote .ai-thesis{font-size:clamp(1.75rem,7.4vw,2.2rem);line-height:1.1}.ai-bench-caption{font-size:.70rem;padding-bottom:10px}.ai-tool-plus{width:17px;height:17px;top:4px;right:4px}.ai-tool-plus svg{width:10px;height:10px}.ai-dialog{border-radius:18px;width:calc(100% - 24px);max-height:calc(100dvh - 24px)}.ai-dialog-content{padding:23px 20px}.ai-dialog-close{top:12px;right:12px}.ai-dialog dl div{grid-template-columns:1fr;gap:5px;padding:13px 0}.ai-dialog dt{font-size:.8rem}.ai-dialog dd{font-size:.88rem}}
+/* Sculpted AI orbit: ray-traced vector emblems in a single studio scene.
+   All three hotspots follow the composition; no card, carousel, or continuous motion. */
+body #automatisation.ai-scene{padding:clamp(38px,4.2vw,64px) 0}
+.ai-editorial{grid-template-columns:minmax(0,.82fr) minmax(0,1.3fr);gap:clamp(5px,1vw,18px);align-items:center}
+.ai-statement{padding-bottom:10px;z-index:2}
+body #automatisation .ai-heading{margin-bottom:20px}
+.ai-quote{padding-top:24px}
+.ai-quote::before{font-size:8.6rem;top:-35px;color:#dfe6fd}
+.ai-quote .ai-thesis{font-size:clamp(1.95rem,3.2vw,2.7rem);max-width:none;line-height:1.04}
+body #automatisation .ai-intro{max-width:39ch;line-height:1.55;margin-top:20px}
+.ai-workbench.ai-orbit-studio{width:100%;margin:0;max-width:none;padding:0;background:transparent;border-radius:0;overflow:visible;perspective:1100px;isolation:isolate}
+.ai-orbit-rig{position:relative;width:100%;aspect-ratio:1200/730;transform:rotateX(var(--orbit-rx,0deg)) rotateY(var(--orbit-ry,0deg));transform-style:preserve-3d;transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.ai-orbit-rig::before{content:"";position:absolute;inset:auto 10% 6% 10%;height:13%;border-radius:50%;background:radial-gradient(ellipse,#34496c24 0%,#34496c10 35%,transparent 73%);filter:blur(13px);pointer-events:none}
+.ai-orbit-render{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;user-select:none;filter:drop-shadow(0 11px 15px #11192f09)}
+.ai-orbit-tools{position:absolute;inset:0;list-style:none;padding:0;margin:0;pointer-events:none}
+.ai-orbit-tool{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);transform:translate(-50%,-50%);pointer-events:none}
+.ai-orbit-chatgpt{--x:23%;--y:51.2%;--w:29%;--h:48.1%}
+.ai-orbit-copilot{--x:50%;--y:25.3%;--w:30%;--h:49.3%}
+.ai-orbit-claude{--x:78%;--y:54.9%;--w:29%;--h:48.1%}
+.ai-orbit-studio .ai-tool-face{pointer-events:auto;-webkit-tap-highlight-color:transparent;appearance:none;display:block;width:100%;height:100%;border:0;border-radius:18px;background:transparent;box-shadow:none;padding:0;position:relative;overflow:visible;cursor:pointer;outline-offset:3px}
+.ai-orbit-studio .ai-tool-face:focus-visible{outline:2px solid #0038ff;border:none}
+.ai-orbit-label{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);display:flex;align-items:center;gap:7px;white-space:nowrap;border:1px solid #dfe3eb;background:#fffffff5;border-radius:999px;padding:5px 8px 5px 11px;box-shadow:0 6px 16px #232d400c;color:#242b3a}
+.ai-orbit-label>span:first-child{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:clamp(.72rem,1.05vw,.88rem);font-weight:760;letter-spacing:-.03em;color:inherit}
+.ai-orbit-label svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;border-radius:50%;padding:2px;box-sizing:border-box;background:#eef0f5;transition:background .2s,color .2s}
+.ai-orbit-studio .ai-tool-face:hover .ai-orbit-label,.ai-orbit-studio .ai-tool-face:focus-visible .ai-orbit-label{border-color:#b8c5e0;color:#0038ff}
+.ai-orbit-studio .ai-tool-face:hover .ai-orbit-label svg,.ai-orbit-studio .ai-tool-face:focus-visible .ai-orbit-label svg{background:#0038ff;color:#fff}
+.ai-orbit-studio .ai-bench-caption{max-width:none;margin:-8px 0 0;padding:0 0 12px;color:#6b7280;font-size:.73rem;font-weight:550;letter-spacing:.015em}
+.ai-governance{margin-top:clamp(12px,2.4vw,27px);padding-top:19px}
+@media(min-width:900px){.ai-orbit-studio{margin-left:8px}}
+@media(max-width:899px){.ai-editorial{grid-template-columns:1fr;gap:4px}.ai-statement{padding-bottom:0}.ai-quote .ai-thesis{max-width:22ch}.ai-workbench.ai-orbit-studio{max-width:600px;margin:0 auto}.ai-orbit-studio .ai-bench-caption{margin:-4px 0 0}}
+@media(max-width:520px){body #automatisation.ai-scene{padding:38px 0}.ai-editorial{gap:6px}.ai-quote{padding-top:15px}.ai-quote::before{font-size:6.5rem;top:-26px}.ai-quote .ai-thesis{font-size:clamp(1.82rem,7.6vw,2.3rem);max-width:21ch;line-height:1.08}body #automatisation .ai-heading{margin-bottom:13px}body #automatisation .ai-intro{margin:14px 0 0}.ai-orbit-render{filter:none}.ai-orbit-label{bottom:-9px;gap:4px;padding:4px 6px 4px 8px}.ai-orbit-label>span:first-child{font-size:.68rem}.ai-orbit-label svg{width:14px;height:14px}.ai-orbit-studio .ai-bench-caption{font-size:.68rem;margin:0;padding:0 0 8px}.ai-governance{margin-top:16px;padding-top:18px}}
+@media(prefers-reduced-motion:reduce){.ai-orbit-rig,.ai-orbit-label svg{transition:none}.ai-orbit-rig{transform:none}}
 @media(max-width:520px){#projets .proj-head{align-items:center;flex-wrap:nowrap;gap:7px}#projets .project-controls{gap:7px;flex-wrap:nowrap}#projets .project-arrow-pair{gap:4px}#projets .project-direction{width:42px;height:44px}#projets .project-counter{font-size:.67rem;letter-spacing:.02em}#projets .proj-title{font-size:clamp(1.85rem,7.2vw,2.5rem)}#projets .stage3d{margin-top:16px}body #metier .work-highlights{gap:8px}.ai-visual-label{font-size:.77rem;gap:6px}.ai-chip{font-size:.60rem;padding:5px 7px}.ai-node{padding:11px}}
 @media(max-width:360px){#projets .project-controls{gap:5px}#projets .project-counter{display:none}#projets .project-arrow-pair{gap:3px}}
 </style>
@@ -4736,16 +4768,15 @@ body #automatisation .ai-dialog-title{font-family:"Plus Jakarta Sans",system-ui,
         <blockquote class="ai-quote"><p class="ai-thesis">L’IA, un outil d’avenir. <strong>La maîtrise fait la différence.</strong></p></blockquote>
         <p class="ai-intro">Au quotidien, je choisis chaque assistant selon ses capacités, ses limites et le besoin métier.</p>
       </div>
-      <figure class="ai-workbench" data-reveal="up" style="--rd:.10s" aria-label="Mes assistants IA au quotidien">
-        <div class="ai-bench-scene">
-          <div class="ai-bench-ground" aria-hidden="true"></div>
-          <ul class="ai-toolset">
-            <li class="ai-tool ai-tool-chatgpt"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de ChatGPT" aria-haspopup="dialog" aria-controls="ai-detail-chatgpt"><img src="/ai-logos/openai.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>ChatGPT</span><span class="ai-tool-plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
-            <li class="ai-tool ai-tool-copilot"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de Microsoft Copilot" aria-haspopup="dialog" aria-controls="ai-detail-copilot"><img src="/ai-logos/copilot-color.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>Copilot</span><span class="ai-tool-plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
-            <li class="ai-tool ai-tool-claude"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de Claude" aria-haspopup="dialog" aria-controls="ai-detail-claude"><img src="/ai-logos/claude-color.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>Claude</span><span class="ai-tool-plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
+      <figure class="ai-workbench ai-orbit-studio" data-reveal="up" style="--rd:.10s" aria-label="Trois assistants IA, une sculpture en 3D">
+        <div class="ai-orbit-rig">
+          <img class="ai-orbit-render" src="/ai-logos/orbit-studio.webp" alt="" width="1200" height="730" decoding="async" loading="eager"/>
+          <ul class="ai-orbit-tools">
+            <li class="ai-orbit-tool ai-orbit-chatgpt"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de ChatGPT" aria-haspopup="dialog" aria-controls="ai-detail-chatgpt"><span class="ai-orbit-label"><span>ChatGPT</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
+            <li class="ai-orbit-tool ai-orbit-copilot"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de Microsoft Copilot" aria-haspopup="dialog" aria-controls="ai-detail-copilot"><span class="ai-orbit-label"><span>Copilot</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
+            <li class="ai-orbit-tool ai-orbit-claude"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de Claude" aria-haspopup="dialog" aria-controls="ai-detail-claude"><span class="ai-orbit-label"><span>Claude</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
           </ul>
         </div>
-        <figcaption class="ai-bench-caption"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v8M6 10h8"/></svg> Sélectionnez un assistant pour découvrir mes usages.</figcaption>
       </figure>
     </div>
     <div class="ai-governance" data-reveal="up">
@@ -5810,6 +5841,16 @@ copyBtn.addEventListener("click",function(){
 (function(){
   var section=document.getElementById('automatisation');
   if(!section)return;
+  var studio=section.querySelector('.ai-orbit-studio'),rig=section.querySelector('.ai-orbit-rig');
+  if(studio&&rig&&matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches){
+    studio.addEventListener('pointermove',function(e){
+      if(e.pointerType!=='mouse')return;
+      var r=studio.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      rig.style.setProperty('--orbit-rx',(-y*7).toFixed(2)+'deg');
+      rig.style.setProperty('--orbit-ry',(x*7).toFixed(2)+'deg');
+    });
+    studio.addEventListener('pointerleave',function(){rig.style.removeProperty('--orbit-rx');rig.style.removeProperty('--orbit-ry')});
+  }
   var opener=null;
   section.querySelectorAll('.ai-tool-face[aria-controls]').forEach(function(button){
     var dialog=document.getElementById(button.getAttribute('aria-controls'));
