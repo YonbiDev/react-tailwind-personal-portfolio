@@ -4305,6 +4305,10 @@ body #contact.scene{background:linear-gradient(135deg,#e9effb,#f5f7fc);border-to
 /* IA — studio gallery, following the selected editorial mockup. */
 body #automatisation.ai-scene{--ai-ink:#0a0a12;--ai-muted:#565b6b;--ai-line:#e1e4eb;--ai-accent:#0038ff;background:#fff;color:var(--ai-ink);padding:clamp(28px,3vw,42px) 0;overflow:hidden;border-top:1px solid var(--ai-line)}
 #automatisation .ai-wrap{max-width:1360px}
+/* Tabs precede their associated panel in focus order; retain the selected visual composition. */
+#automatisation > .ai-gallery{order:1}
+#automatisation > .ai-tabs-wrap{order:2}
+#automatisation > .ai-privacy-wrap{order:3}
 body #automatisation .ai-heading{margin:0 0 clamp(18px,2vw,26px);color:var(--ai-ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:clamp(1.9rem,3.8vw,3.45rem);font-weight:800;line-height:1.08;letter-spacing:-.052em}
 .ai-gallery{width:min(100%,1600px);margin:0 auto}
 .ai-gallery-panel{position:relative;display:grid;grid-template-columns:58% 42%;min-height:clamp(320px,32vw,440px);background:#f7f7f8;isolation:isolate;overflow:hidden}
@@ -4715,6 +4719,13 @@ body #automatisation .ai-dialog-title{font-family:"Plus Jakarta Sans",system-ui,
   <div class="wrap ai-wrap">
     <h2 class="ai-heading" data-reveal="up">Le bon assistant, au bon moment.</h2>
   </div>
+  <div class="wrap ai-wrap ai-tabs-wrap">
+    <div class="ai-tablist" role="tablist" aria-label="Mes assistants IA">
+      <button type="button" class="ai-tab" role="tab" id="ai-tab-chatgpt" aria-selected="false" aria-controls="ai-panel-chatgpt" tabindex="-1"><img src="/ai-logos/openai.svg" alt="" width="43" height="43"/><span>ChatGPT</span></button>
+      <button type="button" class="ai-tab" role="tab" id="ai-tab-copilot" aria-selected="true" aria-controls="ai-panel-copilot" tabindex="0"><img src="/ai-logos/copilot-color.svg" alt="" width="43" height="43"/><span>Copilot</span></button>
+      <button type="button" class="ai-tab" role="tab" id="ai-tab-claude" aria-selected="false" aria-controls="ai-panel-claude" tabindex="-1"><img src="/ai-logos/claude-color.svg" alt="" width="43" height="43"/><span>Claude</span></button>
+    </div>
+  </div>
   <div class="ai-gallery" data-reveal="up">
     <div class="ai-gallery-panel" role="tabpanel" id="ai-panel-chatgpt" aria-labelledby="ai-tab-chatgpt" hidden >
       <div class="ai-gallery-art"><img src="/ai-logos/gallery-chatgpt.webp" alt="" width="1536" height="1024" decoding="async" loading="lazy"/></div>
@@ -4741,12 +4752,7 @@ body #automatisation .ai-dialog-title{font-family:"Plus Jakarta Sans",system-ui,
       </div>
     </div>
   </div>
-  <div class="wrap ai-wrap">
-    <div class="ai-tablist" role="tablist" aria-label="Mes assistants IA">
-      <button type="button" class="ai-tab" role="tab" id="ai-tab-chatgpt" aria-selected="false" aria-controls="ai-panel-chatgpt" tabindex="-1"><img src="/ai-logos/openai.svg" alt="" width="43" height="43"/><span>ChatGPT</span></button>
-      <button type="button" class="ai-tab" role="tab" id="ai-tab-copilot" aria-selected="true" aria-controls="ai-panel-copilot" tabindex="0"><img src="/ai-logos/copilot-color.svg" alt="" width="43" height="43"/><span>Copilot</span></button>
-      <button type="button" class="ai-tab" role="tab" id="ai-tab-claude" aria-selected="false" aria-controls="ai-panel-claude" tabindex="-1"><img src="/ai-logos/claude-color.svg" alt="" width="43" height="43"/><span>Claude</span></button>
-    </div>
+  <div class="wrap ai-wrap ai-privacy-wrap">
     <p class="ai-privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v6c0 4-3 7-8 9-5-2-8-5-8-9V6z"/><path d="m8 12 3 3 5-6"/></svg>Confidentialité dès la conception.</p>
   </div>
     <dialog class="ai-dialog" id="ai-detail-chatgpt" aria-labelledby="ai-title-chatgpt">
