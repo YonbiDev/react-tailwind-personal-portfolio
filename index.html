@@ -4333,6 +4333,48 @@ body #automatisation .ai-intro{max-width:48ch;color:var(--ai-muted);font-size:cl
 @media(max-width:899px){.ai-editorial{grid-template-columns:1fr;gap:24px}.ai-thesis{max-width:21ch}.ai-workbench{max-width:570px;width:100%;margin:0 auto}.ai-bench-scene{height:clamp(224px,53vw,306px)}.ai-tool-face img{width:clamp(45px,11vw,74px);height:clamp(45px,11vw,74px)}.ai-tool-face span{font-size:clamp(.76rem,3vw,.98rem)}}
 @media(max-width:520px){body #automatisation.ai-scene{padding:42px 0}.ai-editorial{gap:20px}body #automatisation .ai-heading{margin-bottom:13px;font-size:1.1rem}.ai-thesis{font-size:clamp(1.92rem,8vw,2.4rem);line-height:1.08}body #automatisation .ai-intro{margin-top:16px}.ai-workbench{border-radius:16px}.ai-bench-scene{height:213px}.ai-tool-face{padding:7px;border-radius:14px;gap:7px;box-shadow:0 4px 0 #dcdfe6,0 7px 0 #cfd4de,0 8px 0 #c2c9d5}.ai-tool-face img{width:clamp(34px,11vw,53px);height:clamp(34px,11vw,53px)}.ai-tool-face span{font-size:clamp(.64rem,2.8vw,.86rem)}.ai-governance{margin-top:25px;padding-top:20px}.ai-governance-head{grid-template-columns:33px minmax(0,1fr);gap:11px;align-items:start}.ai-security-icon{width:33px;height:33px;border-radius:10px}.ai-security-icon svg{width:20px;height:20px}.ai-governance-head p{font-size:.9rem}}
 @media(max-width:360px){.ai-bench-scene{height:183px}.ai-tool-face img{width:32px;height:32px}.ai-tool-face span{font-size:.63rem}}
+/* A short personal quote and details on demand, not another carousel. */
+.ai-statement{position:relative}
+body #automatisation .ai-heading{margin:0 0 17px}
+.ai-quote{position:relative;margin:0;padding:21px 0 0;isolation:isolate}
+.ai-quote::before{content:"“";position:absolute;top:-29px;left:-9px;z-index:-1;font-family:Georgia,serif;font-size:7.7rem;font-weight:700;line-height:1;color:#e3e9fb;pointer-events:none}
+.ai-quote .ai-thesis{max-width:22ch;font-size:clamp(1.95rem,3.55vw,3rem);line-height:1.10;letter-spacing:-.05em}
+.ai-quote .ai-thesis strong{color:#626a79;display:block}
+body #automatisation .ai-intro{margin:17px 0 0}
+.ai-workbench{overflow:visible}
+.ai-bench-scene{border-radius:20px;overflow:hidden}
+.ai-toolset{pointer-events:none}
+.ai-tool-face{pointer-events:auto;-webkit-tap-highlight-color:transparent;appearance:none;position:relative;width:100%;font-family:inherit;cursor:pointer;text-align:center;transition:border-color .2s ease}
+.ai-tool-face:focus-visible{outline:2px solid #0038ff;outline-offset:3px}
+.ai-tool-face:hover{border-color:#a6badf}
+.ai-tool-plus{position:absolute;top:7px;right:7px;width:21px;height:21px;border-radius:50%;background:#eef0f4;color:#444b59;display:grid;place-items:center}
+.ai-tool-plus svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round}
+.ai-tool-face:hover .ai-tool-plus,.ai-tool-face:focus-visible .ai-tool-plus{color:#fff;background:#0038ff}
+.ai-bench-caption{display:flex;align-items:center;justify-content:center;gap:7px;color:#666c79;text-align:center;font-size:.73rem;font-weight:600;line-height:1.35;padding:0 10px 12px;margin:0}
+.ai-bench-caption svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+.ai-dialog{-webkit-tap-highlight-color:transparent;box-sizing:border-box;width:min(640px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 40px);margin:auto;padding:0;border:1px solid #e4e6ed;border-radius:24px;color:#171923;background:#fff;box-shadow:0 24px 80px #11192f2d;overflow:auto;overscroll-behavior:contain}
+.ai-dialog:not([open]){display:none}
+.ai-dialog::backdrop{background:#12192779;backdrop-filter:blur(5px)}
+html.ai-dialog-open{overflow:hidden}
+.ai-dialog-content{padding:clamp(24px,5vw,39px);position:relative}
+.ai-dialog-close{position:absolute;top:16px;right:16px;width:36px;height:36px;display:grid;place-items:center;background:#f0f1f4;border:none;border-radius:50%;color:#353a46;cursor:pointer;padding:0}
+.ai-dialog-close:hover{background:#e2e5eb}
+.ai-dialog-close:focus-visible{outline:2px solid #0038ff;outline-offset:3px}
+.ai-dialog-close svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round}
+.ai-dialog-brand{display:flex;align-items:center;gap:12px;margin-right:33px;font-weight:760;font-size:1.08rem;letter-spacing:-.035em;color:#20242f}
+.ai-dialog-brand img{width:38px;height:38px;object-fit:contain}
+body #automatisation .ai-dialog-title{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:clamp(1.6rem,4vw,2.38rem);font-weight:800;letter-spacing:-.05em;line-height:1.11;color:#0a0a12;margin:24px 0 14px}
+.ai-dialog-lead{font-size:.98rem;line-height:1.58;color:#555d6c;margin:0 0 21px}
+.ai-dialog dl{margin:0}
+.ai-dialog dl div{display:grid;grid-template-columns:125px minmax(0,1fr);column-gap:18px;padding:15px 0;border-top:1px solid #e3e6ee}
+.ai-dialog dl div:last-child{padding-bottom:0}
+.ai-dialog dt{font-size:.84rem;font-weight:760;color:#222a3a;line-height:1.5}
+.ai-dialog dd{margin:0;font-size:.91rem;line-height:1.55;color:#555d6c}
+@media(prefers-reduced-motion:no-preference){.ai-dialog[open]{animation:ai-detail-in .25s cubic-bezier(.22,1,.36,1) both}.ai-dialog[open]::backdrop{animation:ai-backdrop-in .2s ease both}}
+@keyframes ai-detail-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes ai-backdrop-in{from{opacity:0}to{opacity:1}}
+@media(max-width:899px){.ai-quote .ai-thesis{max-width:24ch}.ai-quote{padding-top:17px}}
+@media(max-width:520px){body #automatisation .ai-heading{margin-bottom:13px}.ai-quote::before{font-size:6.5rem;top:-25px;left:-5px}.ai-quote .ai-thesis{font-size:clamp(1.75rem,7.4vw,2.2rem);line-height:1.1}.ai-bench-caption{font-size:.70rem;padding-bottom:10px}.ai-tool-plus{width:17px;height:17px;top:4px;right:4px}.ai-tool-plus svg{width:10px;height:10px}.ai-dialog{border-radius:18px;width:calc(100% - 24px);max-height:calc(100dvh - 24px)}.ai-dialog-content{padding:23px 20px}.ai-dialog-close{top:12px;right:12px}.ai-dialog dl div{grid-template-columns:1fr;gap:5px;padding:13px 0}.ai-dialog dt{font-size:.8rem}.ai-dialog dd{font-size:.88rem}}
 @media(max-width:520px){#projets .proj-head{align-items:center;flex-wrap:nowrap;gap:7px}#projets .project-controls{gap:7px;flex-wrap:nowrap}#projets .project-arrow-pair{gap:4px}#projets .project-direction{width:42px;height:44px}#projets .project-counter{font-size:.67rem;letter-spacing:.02em}#projets .proj-title{font-size:clamp(1.85rem,7.2vw,2.5rem)}#projets .stage3d{margin-top:16px}body #metier .work-highlights{gap:8px}.ai-visual-label{font-size:.77rem;gap:6px}.ai-chip{font-size:.60rem;padding:5px 7px}.ai-node{padding:11px}}
 @media(max-width:360px){#projets .project-controls{gap:5px}#projets .project-counter{display:none}#projets .project-arrow-pair{gap:3px}}
 </style>
@@ -4691,24 +4733,52 @@ body #automatisation .ai-intro{max-width:48ch;color:var(--ai-muted);font-size:cl
     <div class="ai-editorial">
       <div class="ai-statement" data-reveal="up">
         <h2 class="ai-heading">IA &amp; automatisation</h2>
-        <p class="ai-thesis">L’IA, c’est l’avenir. <strong>Elle reste un outil.</strong></p>
-        <p class="ai-intro">Je l’utilise au quotidien et choisis l’assistant selon ses capacités, ses limites et le besoin métier. J’explore aussi les API et les MCP pour automatiser les processus.</p>
+        <blockquote class="ai-quote"><p class="ai-thesis">L’IA, un outil d’avenir. <strong>La maîtrise fait la différence.</strong></p></blockquote>
+        <p class="ai-intro">Au quotidien, je choisis chaque assistant selon ses capacités, ses limites et le besoin métier.</p>
       </div>
       <figure class="ai-workbench" data-reveal="up" style="--rd:.10s" aria-label="Mes assistants IA au quotidien">
         <div class="ai-bench-scene">
           <div class="ai-bench-ground" aria-hidden="true"></div>
           <ul class="ai-toolset">
-            <li class="ai-tool ai-tool-chatgpt"><div class="ai-tool-face"><img src="/ai-logos/openai.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>ChatGPT</span></div></li>
-            <li class="ai-tool ai-tool-copilot"><div class="ai-tool-face"><img src="/ai-logos/copilot-color.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>Copilot</span></div></li>
-            <li class="ai-tool ai-tool-claude"><div class="ai-tool-face"><img src="/ai-logos/claude-color.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>Claude</span></div></li>
+            <li class="ai-tool ai-tool-chatgpt"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de ChatGPT" aria-haspopup="dialog" aria-controls="ai-detail-chatgpt"><img src="/ai-logos/openai.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>ChatGPT</span><span class="ai-tool-plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
+            <li class="ai-tool ai-tool-copilot"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de Microsoft Copilot" aria-haspopup="dialog" aria-controls="ai-detail-copilot"><img src="/ai-logos/copilot-color.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>Copilot</span><span class="ai-tool-plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
+            <li class="ai-tool ai-tool-claude"><button type="button" class="ai-tool-face" aria-label="Découvrir mes usages de Claude" aria-haspopup="dialog" aria-controls="ai-detail-claude"><img src="/ai-logos/claude-color.svg" alt="" width="76" height="76" decoding="async" loading="eager"/><span>Claude</span><span class="ai-tool-plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span></button></li>
           </ul>
         </div>
+        <figcaption class="ai-bench-caption"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v8M6 10h8"/></svg> Sélectionnez un assistant pour découvrir mes usages.</figcaption>
       </figure>
     </div>
     <div class="ai-governance" data-reveal="up">
       <div class="ai-governance-head"><span class="ai-security-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3 26 7v8c0 6-4 10-10 14C10 25 6 21 6 15V7z"/><path d="m11 16 3 3 7-7"/></svg></span><div><h3>La confidentialité n’est pas une option.</h3><p>En entreprise, je limite l’exposition des données sensibles aux assistants : étiquettes Microsoft Purview, droits SharePoint et restrictions de découverte dans Copilot.</p></div></div>
     </div>
   </div>
+    <dialog class="ai-dialog" id="ai-detail-chatgpt" aria-labelledby="ai-title-chatgpt">
+      <div class="ai-dialog-content">
+        <button type="button" class="ai-dialog-close" aria-label="Fermer la fiche" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        <div class="ai-dialog-brand"><img src="/ai-logos/openai.svg" alt="" width="38" height="38"/><span>ChatGPT</span></div>
+        <h3 class="ai-dialog-title" id="ai-title-chatgpt">Explorer un problème, puis construire une solution.</h3>
+        <p class="ai-dialog-lead">Je l’utilise comme partenaire de réflexion pour transformer un besoin métier en pistes concrètes.</p>
+        <dl><div><dt>Usages</dt><dd>Analyse d’un besoin, synthèse, formulation de requêtes SQL, appui au développement et exploration de solutions.</dd></div><div><dt>Automatisation</dt><dd>J’expérimente les API et les MCP, notamment autour de Freshservice, pour relier l’IA aux processus métier plutôt que la limiter au chat.</dd></div><div><dt>Mes limites</dt><dd>Je vérifie le code, les réponses et leurs sources. Les données confidentielles restent dans les outils et connexions autorisés.</dd></div></dl>
+      </div>
+    </dialog>
+    <dialog class="ai-dialog" id="ai-detail-copilot" aria-labelledby="ai-title-copilot">
+      <div class="ai-dialog-content">
+        <button type="button" class="ai-dialog-close" aria-label="Fermer la fiche" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        <div class="ai-dialog-brand"><img src="/ai-logos/copilot-color.svg" alt="" width="38" height="38"/><span>Microsoft Copilot</span></div>
+        <h3 class="ai-dialog-title" id="ai-title-copilot">L’IA intégrée au quotidien de l’entreprise.</h3>
+        <p class="ai-dialog-lead">Je privilégie Copilot quand le besoin s’inscrit dans Microsoft 365 et son environnement de travail.</p>
+        <dl><div><dt>Usages</dt><dd>Synthèses, recherche d’information et accompagnement des utilisateurs dans l’écosystème Microsoft 365.</dd></div><div><dt>Gouvernance</dt><dd>Étiquettes de sensibilité Microsoft Purview, droits et partage SharePoint, restrictions de découverte des contenus sensibles.</dd></div><div><dt>Mes limites</dt><dd>Les restrictions de découverte ne remplacent pas les permissions. Je contrôle les données accessibles et vérifie les résultats avant leur utilisation.</dd></div></dl>
+      </div>
+    </dialog>
+    <dialog class="ai-dialog" id="ai-detail-claude" aria-labelledby="ai-title-claude">
+      <div class="ai-dialog-content">
+        <button type="button" class="ai-dialog-close" aria-label="Fermer la fiche" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        <div class="ai-dialog-brand"><img src="/ai-logos/claude-color.svg" alt="" width="38" height="38"/><span>Claude</span></div>
+        <h3 class="ai-dialog-title" id="ai-title-claude">Approfondir le raisonnement et la conception.</h3>
+        <p class="ai-dialog-lead">Je le choisis lorsque j’ai besoin d’examiner un sujet complexe ou de structurer une réflexion technique.</p>
+        <dl><div><dt>Usages</dt><dd>Analyse de code, réflexion sur une architecture, documentation et rédaction technique.</dd></div><div><dt>Méthode</dt><dd>Donner le contexte et les contraintes, demander plusieurs pistes, comparer leurs avantages et faire valider les choix par des tests.</dd></div><div><dt>Mes limites</dt><dd>Un raisonnement convaincant n’est pas une garantie d’exactitude. Je vérifie les hypothèses et n’envoie pas de données sensibles dans un service non approuvé.</dd></div></dl>
+      </div>
+    </dialog>
 </section>
 
 
@@ -5736,5 +5806,31 @@ copyBtn.addEventListener("click",function(){
 </script>
 
 
+<script>
+(function(){
+  var section=document.getElementById('automatisation');
+  if(!section)return;
+  var opener=null;
+  section.querySelectorAll('.ai-tool-face[aria-controls]').forEach(function(button){
+    var dialog=document.getElementById(button.getAttribute('aria-controls'));
+    if(!dialog||typeof dialog.showModal!=='function')return;
+    button.addEventListener('click',function(){
+      opener=button;
+      dialog.showModal();
+      document.documentElement.classList.add('ai-dialog-open');
+    });
+    dialog.querySelector('.ai-dialog-close').addEventListener('click',function(){dialog.close()});
+    dialog.addEventListener('click',function(e){
+      if(e.target!==dialog)return;
+      var r=dialog.getBoundingClientRect();
+      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
+    });
+    dialog.addEventListener('close',function(){
+      document.documentElement.classList.remove('ai-dialog-open');
+      if(opener){opener.focus({preventScroll:true});opener=null}
+    });
+  });
+})();
+</script>
 </body>
 </html>
