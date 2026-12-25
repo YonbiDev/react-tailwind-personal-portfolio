@@ -1,4 +1,18 @@
-# React + Vite
+# Portfolio de Fouad Benamara
+
+[Consulter mon portfolio professionnel](https://fouad-benamara.vercel.app/)
+
+Chargé des applications métier à Strasbourg, je présente mon expérience avec Dynamics 365 Business Central et NAV, mes projets C#/.NET et mes usages de l’IA.
+
+## Développement local
+
+```sh
+npm ci
+npm run dev
+npm run build
+```
+
+## Base React et Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
