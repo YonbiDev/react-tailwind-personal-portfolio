@@ -7,6 +7,15 @@
 - Vérifier le résultat visuellement sur ordinateur et mobile avant livraison.
 - Ne jamais écrire les textes visibles du portfolio sous la forme « X : Y », « X - Y », « X – Y » ou « X — Y ». Éviter les deux-points et les tirets utilisés comme séparateurs de phrases, y compris dans les titres, slogans, descriptions et légendes. Préférer une phrase naturelle, concise et fluide, ou deux phrases distinctes. Conserver les caractères indispensables aux noms propres, URLs et éléments techniques.
 
+## Anti-slop visuel et éditorial
+
+- Ne pas placer systématiquement un petit label (eyebrow) au-dessus de chaque titre. Le réserver aux cas où il apporte une information utile et distincte du titre.
+- Éviter les cartes imbriquées dans d’autres cartes. Utiliser une hiérarchie claire et des surfaces simples, sans empilement de cadres.
+- Ne pas utiliser une police serif fantaisie simplement pour décorer. Choisir la typographie pour sa lisibilité, sa cohérence avec l’identité et sa fonction.
+- Éviter les polices façon machine à écrire et les animations de frappe (typing) sans raison fonctionnelle ou narrative.
+- Ne pas écraser artificiellement l’espacement des lettres (letter-spacing) pour donner un effet de style. Préserver la lisibilité et l’équilibre typographique.
+- Bannir les mots creux comme « seamless » lorsqu’ils remplacent un fait concret. Décrire précisément l’action, le fonctionnement ou le bénéfice réel, sans promesse vague.
+
 ## Rédaction naturelle, anti-slop
 
 - Bannir le tiret cadratin (—) dans les textes visibles, même pour une incise. Éviter aussi les tirets demi-cadratins (–) et les traits d’union utilisés comme séparateurs de phrases. Réserver les traits d’union aux usages orthographiques ou techniques légitimes.
