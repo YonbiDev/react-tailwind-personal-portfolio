@@ -5077,17 +5077,33 @@ body #contact .foot-in a:focus-visible{outline:2px solid #a5baff;outline-offset:
 /* Les objets restent immobiles et ne changent plus de taille au survol ni au clic. */
 #atelier .at-obj .obj-inner,#atelier .at-obj.is-active .obj-inner,#atelier .at-obj:active .obj-inner,#atelier .at-obj:not(.is-active):hover .obj-inner,#atelier .at-obj.is-active:active .obj-inner{transform:none;transition:none}
 #atelier .at-obj .obj-label{transform:none;transition:background .22s,color .22s}
-#atelier .at-obj .obj-art{animation:none}
+#atelier .at-obj .obj-art{animation:none;filter:saturate(.75);opacity:1;transition:none}
+#atelier .at-obj.is-active .obj-art{filter:saturate(.75);opacity:1}
+#atelier .at-obj[data-at="al"],#atelier .at-obj[data-at="perso"]{z-index:3}
+#atelier .at-obj[data-at="accompagnement"]{z-index:5}
+#atelier .at-obj[data-at="migration"],#atelier .at-obj[data-at="csharp"]{z-index:4}
 #atelier .at-obj.is-active .code-line,#atelier .at-obj.is-active .slider i,#atelier .at-obj.is-active .art-bubble,#atelier .at-obj.is-active .person,#atelier .at-obj.is-active .art-token,#atelier .at-obj.is-active .carton.bc,#atelier .at-obj.is-active .art-phone{animation:none}
 #erpModal[open],#erpSide:not([hidden]){animation:none}
 #contact .copy-note.sr-only{position:absolute;width:1px;height:1px;min-height:0;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 /* Une animation d'ambiance par section. Aucun contrôle ou texte ne se déplace. */
+/* Les cinq illustrations flottent au repos, sans déplacer leur bouton ni leur légende.
+   L'interaction fige l'animation à l'image courante plutôt que de repositionner les objets. */
+html.anim #metier #atelier .at-obj .obj-art{animation:workObjectFloat 5.2s ease-in-out infinite;animation-play-state:paused}
+html.anim #metier #atelier .at-obj[data-at="al"] .obj-art{animation-delay:-.5s}
+html.anim #metier #atelier .at-obj[data-at="perso"] .obj-art{animation-delay:-1.6s}
+html.anim #metier #atelier .at-obj[data-at="accompagnement"] .obj-art{animation-delay:-2.7s}
+html.anim #metier #atelier .at-obj[data-at="migration"] .obj-art{animation-delay:-3.8s}
+html.anim #metier #atelier .at-obj[data-at="csharp"] .obj-art{animation-delay:-4.6s}
+@keyframes workObjectFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
 html.anim #metier #atelier .at-obj[data-at="csharp"] .scan-line{animation:atScan 3.2s ease-in-out infinite;animation-play-state:paused}
-html.anim #metier.ambient-on #atelier .at-obj[data-at="csharp"] .scan-line{animation-play-state:running}
-/* La couverture du projet se rapproche lentement ; cadre et boutons stables. */
-html.anim #projets #stage3d .card.active .card-media>img{animation:projectCamera 6s ease-in-out infinite;animation-play-state:paused;transform-origin:center}
-html.anim #projets.ambient-on #stage3d .card.active .card-media>img{animation-play-state:running}
-@keyframes projectCamera{0%,100%{scale:1;translate:0 0}50%{scale:1.10;translate:1% -1%}}
+html.anim #metier.ambient-on #atelier .at-obj .obj-art,html.anim #metier.ambient-on #atelier .at-obj[data-at="csharp"] .scan-line{animation-play-state:running}
+html.anim body:has(#erpSide:not([hidden]),#erpModal[open]) #metier.ambient-on #atelier .at-obj .obj-art,html.anim body:has(#erpSide:not([hidden]),#erpModal[open]) #metier.ambient-on #atelier .at-obj .scan-line,html.anim #metier.ambient-on #atelier:has(.at-obj:active) .at-obj .obj-art,html.anim #metier.ambient-on #atelier:has(.at-obj:active) .at-obj .scan-line{animation-play-state:paused}
+/* C'est la carte centrale entière qui flotte : le transform 3D du carrousel reste indépendant. */
+html.anim #projets #stage3d .card.active{animation:projectCardFloat 5.2s ease-in-out .55s infinite;animation-play-state:paused;animation-fill-mode:backwards}
+html.anim #projets.ambient-on #stage3d .card.active{animation-play-state:running}
+html.anim #projets.ambient-on #stage3d:active .card.active,html.anim #projets.ambient-on #stage3d .card.active:focus-within{animation-play-state:paused}
+@keyframes projectCardFloat{0%,100%{translate:0 0}50%{translate:0 -13px}}
+@media(max-width:760px){@keyframes projectCardFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}}
 html.anim #stack .orbit-hub::after{content:"";position:absolute;inset:-9px;border:2px solid transparent;border-top-color:rgba(0,56,255,.62);border-right-color:rgba(0,163,255,.24);border-radius:50%;pointer-events:none;animation:hubOrbit 9s linear infinite;animation-play-state:paused}
 html.anim #stack.ambient-on .orbit-hub::after{animation-play-state:running}
 @keyframes hubOrbit{to{transform:rotate(360deg)}}
@@ -5114,8 +5130,8 @@ html.anim body #contact.scene.ambient-on{animation-play-state:running}
 @keyframes contactLight{from{background-position:0 0,0 0,0 0}to{background-position:100% 80%,100% 80%,0 0}}
 html.anim .hero:not(.ambient-on) .partner-track,html.anim .hero:not(.ambient-on) .map-pulse{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){
-  html.anim #metier #atelier .at-obj[data-at="csharp"] .scan-line,html.anim #projets #stage3d .card.active .card-media>img,html.anim #stack .orbit-hub::after,html.anim #automatisation .auto-panel:not([hidden]) .auto-visual img,html.anim #parcours .timeline::before,html.anim #parcours .timeline.in::before,html.anim body #contact.scene{animation:none!important}
-  html.anim #automatisation .auto-visual img,html.anim #projets #stage3d .card.active .card-media>img{translate:none!important;rotate:none!important;scale:none!important}
+  html.anim #metier #atelier .at-obj .obj-art,html.anim #metier #atelier .at-obj[data-at="csharp"] .scan-line,html.anim #projets #stage3d .card.active,html.anim #stack .orbit-hub::after,html.anim #automatisation .auto-panel:not([hidden]) .auto-visual img,html.anim #parcours .timeline::before,html.anim #parcours .timeline.in::before,html.anim body #contact.scene{animation:none!important}
+  html.anim #automatisation .auto-visual img,html.anim #projets #stage3d .card.active,html.anim #metier #atelier .at-obj .obj-art{translate:none!important;rotate:none!important;scale:none!important}
   html.anim #stack .orbit-hub::after{display:none}
 }
 </style>
