@@ -5084,27 +5084,39 @@ body #contact .foot-in a:focus-visible{outline:2px solid #a5baff;outline-offset:
 /* Une animation d'ambiance par section. Aucun contrôle ou texte ne se déplace. */
 html.anim #metier #atelier .at-obj[data-at="csharp"] .scan-line{animation:atScan 3.2s ease-in-out infinite;animation-play-state:paused}
 html.anim #metier.ambient-on #atelier .at-obj[data-at="csharp"] .scan-line{animation-play-state:running}
-html.anim #projets #stage3d .card.active .card-media::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.17) 49%,transparent 68%);transform:translateX(-110%);animation:projectReflection 12s ease-in-out infinite;animation-play-state:paused}
-html.anim #projets.ambient-on #stage3d .card.active .card-media::after{animation-play-state:running}
-@keyframes projectReflection{0%,12%{transform:translateX(-110%)}55%,100%{transform:translateX(110%)}}
+/* La couverture du projet se rapproche lentement ; cadre et boutons stables. */
+html.anim #projets #stage3d .card.active .card-media>img{animation:projectCamera 6s ease-in-out infinite;animation-play-state:paused;transform-origin:center}
+html.anim #projets.ambient-on #stage3d .card.active .card-media>img{animation-play-state:running}
+@keyframes projectCamera{0%,100%{scale:1;translate:0 0}50%{scale:1.10;translate:1% -1%}}
 html.anim #stack .orbit-hub::after{content:"";position:absolute;inset:-9px;border:2px solid transparent;border-top-color:rgba(0,56,255,.62);border-right-color:rgba(0,163,255,.24);border-radius:50%;pointer-events:none;animation:hubOrbit 9s linear infinite;animation-play-state:paused}
 html.anim #stack.ambient-on .orbit-hub::after{animation-play-state:running}
 @keyframes hubOrbit{to{transform:rotate(360deg)}}
-html.anim #automatisation.ambient-on .auto-panel:not([hidden]):not(.swap) .auto-visual img{animation:assistantFloat 5.4s ease-in-out infinite}
-@keyframes assistantFloat{0%,100%{translate:0 0}50%{translate:0 -6px}}
-html.anim #parcours .timeline::before{background-size:100% 240%;animation:ambientRail 8s ease-in-out infinite alternate;animation-play-state:paused}
-html.anim #parcours .timeline.in::before{animation:lineDraw 1.15s var(--ease-premium) .04s backwards,ambientRail 8s ease-in-out infinite alternate;animation-play-state:running,paused}
+/* L'animation d'entrée et le flottement coexistent, y compris après un changement d'onglet. */
+html.anim #automatisation .auto-panel:not([hidden]) .auto-visual img{animation:assistantFloat 4.2s ease-in-out infinite;animation-play-state:paused}
+html.anim #automatisation .auto-panel.swap:not([hidden]) .auto-visual img{animation:autoImgIn .38s var(--ease),assistantFloat 4.2s ease-in-out infinite;animation-play-state:running,paused}
+html.anim #automatisation.ambient-on .auto-panel:not([hidden]) .auto-visual img{animation-play-state:running}
+html.anim #automatisation.ambient-on .auto-panel.swap:not([hidden]) .auto-visual img{animation-play-state:running,running}
+@keyframes assistantFloat{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -16px;rotate:2.5deg}}
+@media(max-width:760px){@keyframes assistantFloat{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -12px;rotate:2.5deg}}}
+/* Un flux bleu parcourt toute la frise, visible même sur une portion de l'écran. */
+html.anim #parcours .timeline::before{
+ width:5px;translate:-1px 0;
+ background-image:linear-gradient(180deg,transparent 0 15px,#0038ff 28px,#00b5ff 54px,#0038ff 80px,transparent 95px 160px),linear-gradient(#c0cce6,#a6b8df);
+ background-size:100% 160px,100% 100%;background-repeat:repeat-y,no-repeat;background-position:0 0,0 0;
+ animation:ambientRail 2.8s linear infinite;animation-play-state:paused
+}
+html.anim #parcours .timeline.in::before{animation:lineDraw 1.15s var(--ease-premium) .04s backwards,ambientRail 2.8s linear infinite;animation-play-state:running,paused}
 html.anim #parcours.ambient-on .timeline::before{animation-play-state:running}
 html.anim #parcours.ambient-on .timeline.in::before{animation-play-state:running,running}
-@keyframes ambientRail{from{background-position:0 0}to{background-position:0 100%}}
+@keyframes ambientRail{from{background-position:0 0,0 0}to{background-position:0 160px,0 0}}
 html.anim body #contact.scene{background-size:140% 140%,140% 140%,100% 100%;animation:contactLight 14s ease-in-out infinite alternate;animation-play-state:paused}
 html.anim body #contact.scene.ambient-on{animation-play-state:running}
 @keyframes contactLight{from{background-position:0 0,0 0,0 0}to{background-position:100% 80%,100% 80%,0 0}}
 html.anim .hero:not(.ambient-on) .partner-track,html.anim .hero:not(.ambient-on) .map-pulse{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){
-  html.anim #metier #atelier .at-obj[data-at="csharp"] .scan-line,html.anim #projets #stage3d .card.active .card-media::after,html.anim #stack .orbit-hub::after,html.anim #automatisation.ambient-on .auto-panel:not([hidden]):not(.swap) .auto-visual img,html.anim #parcours .timeline::before,html.anim #parcours .timeline.in::before,html.anim body #contact.scene{animation:none!important}
-  html.anim #automatisation .auto-visual img{translate:none!important}
-  html.anim #projets #stage3d .card.active .card-media::after,html.anim #stack .orbit-hub::after{display:none}
+  html.anim #metier #atelier .at-obj[data-at="csharp"] .scan-line,html.anim #projets #stage3d .card.active .card-media>img,html.anim #stack .orbit-hub::after,html.anim #automatisation .auto-panel:not([hidden]) .auto-visual img,html.anim #parcours .timeline::before,html.anim #parcours .timeline.in::before,html.anim body #contact.scene{animation:none!important}
+  html.anim #automatisation .auto-visual img,html.anim #projets #stage3d .card.active .card-media>img{translate:none!important;rotate:none!important;scale:none!important}
+  html.anim #stack .orbit-hub::after{display:none}
 }
 </style>
 </head>
