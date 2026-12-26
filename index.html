@@ -5037,6 +5037,42 @@ body #automatisation h2.section-title{max-width:100%}
 @media(max-width:520px){body #projets .proj-head{flex-wrap:wrap;row-gap:12px;align-items:flex-end}body #projets .proj-head>div:first-child{min-width:0;flex:1 1 160px}body #projets .project-controls{margin-left:auto}body #projets h2.section-title{font-size:clamp(1.62rem,6.1vw,2.1rem)}}
 @media(prefers-reduced-motion:reduce){body .scene h2.section-title::after{transform:scaleX(1) rotate(-1deg)!important;opacity:1!important;transition:none!important}}
 </style>
+<style id="contact-and-heading-refinement">
+/* Un seul gabarit d'icône, calibré sur les quatre carrés Microsoft. */
+body .scene h2.section-title{--title-mark-size:34px}
+body .scene h2.section-title .section-title-mark,body #stack h2.section-title .ms-logo{display:block;width:var(--title-mark-size);height:var(--title-mark-size);flex:0 0 var(--title-mark-size);object-fit:contain}
+body #stack h2.section-title .ms-logo{display:grid;grid-template-columns:repeat(2,1fr);gap:3px}
+body #metier h2.section-title .lingenheld-mark{width:var(--title-mark-size);height:var(--title-mark-size)}
+body #contact.scene{padding:0;background:linear-gradient(153deg,transparent 58%,rgba(0,56,255,.042) 58%,rgba(0,56,255,.042) 58.22%,transparent 58.22%),linear-gradient(153deg,transparent 65%,rgba(255,255,255,.7) 65%,rgba(255,255,255,.7) 78%,transparent 78%),linear-gradient(112deg,#f8faff 0%,#e7eefb 100%);border-top:1px solid #e0e6f5;color:var(--ink)}
+body #contact .contact-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:clamp(32px,6vw,88px);padding-top:clamp(64px,8vw,112px);padding-bottom:clamp(56px,7vw,100px)}
+body #contact .contact-head{display:block}
+body #contact .sub{max-width:36ch;color:#424d66;font-size:clamp(.98rem,1.4vw,1.15rem);line-height:1.55;margin:22px 0 0}
+body #contact .contact-links{min-width:0;position:relative;display:grid;grid-template-columns:1fr;align-self:center}
+body #contact .contact-actions{margin:0;display:block}
+body #contact .contact-linkedin{display:flex;align-items:center;gap:13px;border-top:1px solid #bac8e3;border-bottom:1px solid #bac8e3;padding:19px 0;min-height:62px;text-decoration:none;color:var(--ink);font-weight:750;font-size:clamp(1.05rem,1.6vw,1.22rem);transition:color .25s ease}
+body #contact .contact-linkedin-mark{width:26px;height:26px;flex:none}
+body #contact .contact-linkedin span{flex:1;min-width:0}
+body #contact .contact-external{width:20px;height:20px;flex:none;color:var(--blue);transition:transform .25s ease}
+body #contact .contact-linkedin:hover{color:var(--blue)}
+body #contact .contact-linkedin:hover .contact-external{transform:translate(2px,-2px)}
+body #contact .mail-btn{margin:0;width:100%;padding:18px 0;min-height:60px;border-bottom:1px solid #bac8e3;display:flex;gap:12px;justify-content:space-between;align-items:center;max-width:100%;font-size:clamp(.92rem,1.45vw,1.12rem);line-height:1.45;letter-spacing:0;font-weight:650;color:#243048;background:transparent}
+body #contact .mail-btn .contact-email-text{background:none;min-width:0;overflow-wrap:anywhere;padding:0}
+body #contact .mail-btn:hover{color:var(--blue)}
+body #contact .mail-btn .copy-icon{margin:0;color:var(--blue)}
+body #contact .copy-note{font-size:.84rem;margin:6px 0 0;min-height:0;color:#455676}
+body #contact .copy-note:empty{margin:0}
+body #contact .contact-linkedin:focus-visible,body #contact .mail-btn:focus-visible{outline:2px solid var(--blue);outline-offset:5px;border-radius:3px}
+body #contact footer{margin:0;background:#080808;border:0;padding:16px 0 max(16px,env(safe-area-inset-bottom,0px));color:#fff}
+body #contact .foot-in{gap:4px 24px;align-items:center}
+body #contact .foot-in a,body #contact .foot-in a svg{color:#fff}
+body #contact .foot-in a{font-size:.94rem;font-weight:650;padding:8px 0}
+body #contact .foot-in a:hover{color:#a5baff}
+body #contact .foot-in a:focus-visible{outline:2px solid #a5baff;outline-offset:4px}
+.foot-signature{display:inline-flex;align-items:center;margin-right:auto}
+.foot-signature img{display:block;width:28px;height:28px;filter:brightness(0) invert(1)}
+@media(max-width:760px){body .scene h2.section-title{--title-mark-size:24px}body #contact .contact-layout{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:48px;padding-bottom:44px}body #contact .sub{margin-top:16px}body #contact .contact-linkedin{min-height:58px;padding:15px 0}body #contact .mail-btn{min-height:56px;padding:15px 0}body #contact .foot-in{gap:4px 16px}.foot-signature img{width:24px;height:24px}body #contact .foot-in a svg{width:22px;height:22px}}
+@media(prefers-reduced-motion:reduce){body #contact .contact-linkedin,body #contact .contact-external{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#projets">Aller directement aux projets</a>
@@ -5145,7 +5181,7 @@ body #automatisation h2.section-title{max-width:100%}
 <section class="scene focus" id="metier" data-scene="Mon expertise">
   <div class="wrap">
     <div class="work-head" data-reveal="left">
-      <h2 class="section-title"><img class="section-title-mark lingenheld-mark" src="/portfolio-media/cf934c61dd4d0dee09af.png" alt="" aria-hidden="true" width="240" height="199" loading="lazy" decoding="async"><span class="section-title-text">Mon travail chez Lingenheld</span></h2>
+      <h2 class="section-title"><svg class="section-title-mark lingenheld-mark" viewBox="42 4 150 140" aria-hidden="true" focusable="false"><image href="/portfolio-media/cf934c61dd4d0dee09af.png" width="240" height="199"/></svg><span class="section-title-text">Mon travail chez Lingenheld</span></h2>
       <p class="work-summary">Je travaille avec les équipes opérationnelles pour adapter l’ERP Microsoft Dynamics à leurs besoins.</p>
     </div>
 
@@ -5400,7 +5436,7 @@ body #automatisation h2.section-title{max-width:100%}
 <!-- IA & AUTOMATISATION -->
 <section class="scene auto" id="automatisation" data-scene="Le bon assistant, au bon moment">
   <div class="wrap">
-    <h2 class="auto-title section-title" data-reveal="left"><span class="section-title-ai" aria-hidden="true"><img src="/portfolio-media/b9016b7f48d58961d602.webp" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="/portfolio-media/9a05dc6a53676c81def5.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="/portfolio-media/1424169f40c5e96c90e3.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span class="section-title-text">Le bon assistant, <em>au bon moment.</em></span></h2>
+    <h2 class="auto-title section-title" data-reveal="left"><svg class="section-title-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="#0038ff" d="M0 2h7.5v28H0zM9 30 18.4 2h5.5L32 30h-7.5l-1.8-7h-5.9l-2 7zM18.5 17h3.1L20 10z" fill-rule="evenodd"/></svg><span class="section-title-text">Le bon assistant, <em>au bon moment.</em></span></h2>
     <p class="auto-lead" data-reveal="up">Chaque jour, je choisis l’assistant adapté au besoin et j’explore de nouveaux usages de l’IA.</p>
 
     <div class="auto-show">
@@ -5460,7 +5496,7 @@ body #automatisation h2.section-title{max-width:100%}
 <!-- 5 PARCOURS -->
 <section class="scene path" id="parcours" data-scene="Mon parcours">
   <div class="wrap">
-    <h2 class="path-title section-title" data-rise data-reveal="up"><svg class="section-title-mark section-title-path" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 25V17a5 5 0 0 1 5-5h8a5 5 0 0 0 5-5V5"/><circle cx="7" cy="26" r="3" fill="white"/><circle cx="25" cy="5" r="3" fill="white"/><path d="M13 18h10"/></svg><span class="section-title-text">Mon parcours</span></h2>
+    <h2 class="path-title section-title" data-rise data-reveal="up"><svg class="section-title-mark section-title-path" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 27V18.5a5 5 0 0 1 5-5h12a5 5 0 0 0 5-5V5" fill="none" stroke="#0038ff" stroke-width="4" stroke-linecap="round"/><circle cx="5" cy="27" r="5" fill="#0038ff"/><circle cx="27" cy="5" r="5" fill="#0038ff"/></svg><span class="section-title-text">Mon parcours</span></h2>
     <ol class="timeline">
       <li class="tl-item" data-rise data-reveal="left"><time class="when" datetime="2024-09">Depuis<br/>sept. 2024</time><span class="dot" aria-hidden="true"></span><div class="tl-main"><img src="/portfolio-media/cf934c61dd4d0dee09af.png" alt="" aria-hidden="true" width="240" height="199" loading="lazy" decoding="async"/><div><h3>Groupe Lingenheld, Strasbourg</h3><p><strong>Chargé des applications métier / ERP</strong> en CDI depuis septembre 2026. Je développe en C/AL et C#/.NET, participe aux intégrations et prépare la migration de Dynamics NAV vers Business Central.</p><p>J’ai auparavant été <strong>assistant chef de projet ERP</strong> en alternance de septembre 2024 à août 2026.</p></div></div></li>
       <li class="tl-item" data-rise data-reveal="left" style="--d:.12s"><span class="when"><time datetime="2024">2024</time><br/>à <time datetime="2026">2026</time></span><span class="dot" aria-hidden="true"></span><div class="tl-main"><img src="/portfolio-media/caac06d757bb3c135945.png" alt="" aria-hidden="true" width="240" height="136" loading="lazy" decoding="async"/><div><h3>Université de Haute-Alsace</h3><p>Master MIAGE.</p></div></div></li>
@@ -5475,18 +5511,22 @@ body #automatisation h2.section-title{max-width:100%}
 
 <!-- 7 CONTACT -->
 <section class="scene contact" id="contact" data-scene="Contact">
-  <div class="wrap">
-    <div class="contact-head">
-      <h2 class="section-title" data-rise data-reveal="up"><svg class="section-title-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="3" fill="#0A66C2"/><path fill="#fff" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg><span class="section-title-text">On reste en <em>contact</em>&nbsp;?</span></h2>
+  <div class="wrap contact-layout">
+    <div class="contact-intro">
+      <div class="contact-head">
+        <h2 class="section-title" data-rise data-reveal="up"><svg class="section-title-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="#0038ff" d="M0 5.5A3.5 3.5 0 0 1 3.5 2h25A3.5 3.5 0 0 1 32 5.5v21a3.5 3.5 0 0 1-3.5 3.5h-25A3.5 3.5 0 0 1 0 26.5z"/><path d="m3.3 7 11 10a2.4 2.4 0 0 0 3.4 0l11-10" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="section-title-text">On reste en <em>contact</em>&nbsp;?</span></h2>
+      </div>
+      <p class="sub" data-rise data-reveal="soft" style="--rd:.16s">Échangeons sur les applications métier, le développement et l’automatisation.</p>
     </div>
-    <p class="sub" data-rise data-reveal="soft" style="--rd:.16s">Vous pouvez me contacter sur LinkedIn pour échanger sur les applications métier, le développement et l’automatisation.</p>
-    <div class="contact-actions" data-reveal="up" style="--rd:.32s">
-      <a class="btn" href="https://www.linkedin.com/in/fouad-benamara/" target="_blank" rel="noopener" aria-label="Me contacter sur LinkedIn">LinkedIn</a>
+    <div class="contact-links" data-reveal="up" style="--rd:.2s">
+      <div class="contact-actions">
+        <a class="contact-linkedin" href="https://www.linkedin.com/in/fouad-benamara/" target="_blank" rel="noopener" aria-label="Me contacter sur LinkedIn"><svg viewBox="0 0 24 24" class="contact-linkedin-mark" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="3" fill="#0A66C2"/><path fill="#fff" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg><span>Échanger sur LinkedIn</span><svg class="contact-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </div>
+      <button class="mail-btn" id="copy-mail" data-reveal="soft" style="--rd:.48s" type="button" aria-label="Copier l'adresse email fouad.benamara06@gmail.com"><span class="contact-email-text">fouad.benamara06@gmail.com</span><span class="copy-icon" aria-hidden="true"><svg class="copy-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span></button>
+      <p class="copy-note" id="copy-note" aria-live="polite"></p>
     </div>
-    <button class="mail-btn" id="copy-mail" data-reveal="soft" style="--rd:.48s" type="button" aria-label="Copier l'adresse email fouad.benamara06@gmail.com"><span>fouad.benamara06@gmail.com</span><span class="copy-icon" aria-hidden="true"><svg class="copy-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span></button>
-    <p class="copy-note" id="copy-note" aria-live="polite"></p>
   </div>
-  <footer><div class="wrap foot-in">
+  <footer><div class="wrap foot-in"><span class="foot-signature" aria-hidden="true"><img src="/fb-logo.svg" alt="" width="28" height="28"></span>
     <a data-reveal="pop" href="https://github.com/YonbiDev" target="_blank" rel="noopener" aria-label="GitHub de Fouad Benamara"><svg class="gh" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub</a>
     <a data-reveal="pop" style="--rd:.14s" href="https://www.linkedin.com/in/fouad-benamara/" target="_blank" rel="noopener" aria-label="LinkedIn de Fouad Benamara"><svg class="li" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a>
   </div></footer>
