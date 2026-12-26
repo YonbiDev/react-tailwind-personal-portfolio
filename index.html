@@ -5015,13 +5015,35 @@ body #projets.scene,
 body #automatisation.scene,
 body #contact.scene{background:#fff;}
 </style>
+<style id="section-title-identity">
+/* Titres principaux : même rythme visuel que le titre Microsoft. */
+#site-header .site-brand{min-width:44px;min-height:44px;justify-content:center;gap:0;flex:none}
+#site-header .site-brand-mark{width:34px;height:34px;margin:0}
+body .scene h2.section-title{display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin-top:0;margin-bottom:0;font-size:clamp(1.72rem,5.5vw,2.9rem);font-weight:750;line-height:1.08;letter-spacing:-.025em;padding-bottom:14px;color:var(--ink);position:relative}
+body .scene h2.section-title .section-title-text{min-width:0;overflow-wrap:normal;color:inherit}
+body .scene h2.section-title .section-title-mark{display:block;width:.76em;height:.76em;flex:none;object-fit:contain}
+body .scene h2.section-title .ms-logo{display:grid;grid-template-columns:repeat(2,1fr);gap:3px}
+body .scene h2.section-title .lingenheld-mark{width:.9em;height:.9em}
+.section-title-path{color:var(--blue)}
+.section-title-ai{display:inline-flex;align-items:center;gap:5px;flex:none}
+.section-title-ai img{display:block;width:.53em;height:.53em;object-fit:contain}
+body .scene h2.section-title em{font-style:normal;color:inherit}
+body .scene h2.section-title::after{left:0;bottom:0;width:clamp(76px,16vw,148px);height:5px;border-radius:99px;background:linear-gradient(90deg,var(--blue),#00a3ff);box-shadow:0 3px 12px rgba(0,56,255,.28);transform-origin:left center}
+body .scene h2.section-title.inked::after{opacity:1;transform:scaleX(1) rotate(-1deg)}
+body #metier .work-head h2.section-title{max-width:100%}
+body #automatisation h2.section-title{max-width:100%}
+@media(min-width:1280px){body #automatisation h2.section-title{margin-left:clamp(90px,9vw,176px);max-width:calc(100% - clamp(90px,9vw,176px))}}
+@media(max-width:760px){body .scene h2.section-title{font-size:clamp(1.62rem,6.1vw,2.1rem);gap:9px;padding-bottom:12px}body .scene h2.section-title::after{height:4px}#site-header .site-brand-mark{width:32px;height:32px}.section-title-ai{gap:3px}body .scene h2.section-title .section-title-ai img{width:.52em;height:.52em}}
+@media(max-width:520px){body #projets .proj-head{flex-wrap:wrap;row-gap:12px;align-items:flex-end}body #projets .proj-head>div:first-child{min-width:0;flex:1 1 160px}body #projets .project-controls{margin-left:auto}body #projets h2.section-title{font-size:clamp(1.62rem,6.1vw,2.1rem)}}
+@media(prefers-reduced-motion:reduce){body .scene h2.section-title::after{transform:scaleX(1) rotate(-1deg)!important;opacity:1!important;transition:none!important}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#projets">Aller directement aux projets</a>
 
 <header id="site-header" aria-label="En-tête du portfolio">
   <div class="site-header-inner">
-    <a class="site-brand" href="#top" aria-label="Fouad Benamara, accueil"><img class="site-brand-mark" src="/fb-logo.svg" width="22" height="22" alt="" aria-hidden="true">Fouad Benamara<span class="brand-dot" aria-hidden="true">.</span></a>
+    <a class="site-brand" href="#top" aria-label="Fouad Benamara, accueil"><img class="site-brand-mark" src="/fb-logo.svg" width="34" height="34" alt="" aria-hidden="true"></a>
     <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Ouvrir le menu"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
     <nav class="site-navigation" id="site-navigation" aria-label="Navigation principale">
       <a href="#metier">Métier</a>
@@ -5123,8 +5145,7 @@ body #contact.scene{background:#fff;}
 <section class="scene focus" id="metier" data-scene="Mon expertise">
   <div class="wrap">
     <div class="work-head" data-reveal="left">
-      <span class="company"><img src="/portfolio-media/cf934c61dd4d0dee09af.png" alt="Logo Groupe Lingenheld" width="240" height="199" loading="lazy" decoding="async"/></span>
-      <h2>Mon travail chez Lingenheld</h2>
+      <h2 class="section-title"><img class="section-title-mark lingenheld-mark" src="/portfolio-media/cf934c61dd4d0dee09af.png" alt="" aria-hidden="true" width="240" height="199" loading="lazy" decoding="async"><span class="section-title-text">Mon travail chez Lingenheld</span></h2>
       <p class="work-summary">Je travaille avec les équipes opérationnelles pour adapter l’ERP Microsoft Dynamics à leurs besoins.</p>
     </div>
 
@@ -5236,7 +5257,7 @@ body #contact.scene{background:#fff;}
   <div class="wrap">
     <div class="proj-head" data-reveal="up">
       <div>
-        <h2 class="proj-title" data-rise>Mes projets</h2>
+        <h2 class="proj-title section-title" data-rise><img class="section-title-mark" src="/fb-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span class="section-title-text">Mes projets</span></h2>
         <p class="project-swipe-hint">Glisser pour explorer</p>
       </div>
       <div class="project-controls" aria-label="Navigation des projets">
@@ -5304,7 +5325,7 @@ body #contact.scene{background:#fff;}
 <section class="scene stack-scene" id="stack" data-scene="Ma stack Microsoft">
   <div class="wrap">
     <div class="stack-block">
-      <h2 class="stack-title" data-reveal="up"><span class="ms-logo" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>Ma stack Microsoft</h2>
+      <h2 class="stack-title section-title" data-reveal="up"><span class="ms-logo section-title-mark" aria-hidden="true"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span><span class="section-title-text">Ma stack Microsoft</span></h2>
       <div class="orbit-stage" id="orbit-stage" data-reveal="scale" role="group" aria-label="Ma stack Microsoft en orbite. Sélectionnez une carte pour la voir de face.">
         <div class="orbit-floor" aria-hidden="true"></div>
         <div class="orbit-hub" aria-hidden="true"><span class="hub-squares"><i></i><i></i><i></i><i></i></span></div>
@@ -5379,7 +5400,7 @@ body #contact.scene{background:#fff;}
 <!-- IA & AUTOMATISATION -->
 <section class="scene auto" id="automatisation" data-scene="Le bon assistant, au bon moment">
   <div class="wrap">
-    <h2 class="auto-title" data-reveal="left">Le bon assistant, <em>au bon moment.</em></h2>
+    <h2 class="auto-title section-title" data-reveal="left"><span class="section-title-ai" aria-hidden="true"><img src="/portfolio-media/b9016b7f48d58961d602.webp" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="/portfolio-media/9a05dc6a53676c81def5.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><img src="/portfolio-media/1424169f40c5e96c90e3.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span><span class="section-title-text">Le bon assistant, <em>au bon moment.</em></span></h2>
     <p class="auto-lead" data-reveal="up">Chaque jour, je choisis l’assistant adapté au besoin et j’explore de nouveaux usages de l’IA.</p>
 
     <div class="auto-show">
@@ -5439,7 +5460,7 @@ body #contact.scene{background:#fff;}
 <!-- 5 PARCOURS -->
 <section class="scene path" id="parcours" data-scene="Mon parcours">
   <div class="wrap">
-    <h2 class="path-title" data-rise data-reveal="up">Mon parcours</h2>
+    <h2 class="path-title section-title" data-rise data-reveal="up"><svg class="section-title-mark section-title-path" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 25V17a5 5 0 0 1 5-5h8a5 5 0 0 0 5-5V5"/><circle cx="7" cy="26" r="3" fill="white"/><circle cx="25" cy="5" r="3" fill="white"/><path d="M13 18h10"/></svg><span class="section-title-text">Mon parcours</span></h2>
     <ol class="timeline">
       <li class="tl-item" data-rise data-reveal="left"><time class="when" datetime="2024-09">Depuis<br/>sept. 2024</time><span class="dot" aria-hidden="true"></span><div class="tl-main"><img src="/portfolio-media/cf934c61dd4d0dee09af.png" alt="" aria-hidden="true" width="240" height="199" loading="lazy" decoding="async"/><div><h3>Groupe Lingenheld, Strasbourg</h3><p><strong>Chargé des applications métier / ERP</strong> en CDI depuis septembre 2026. Je développe en C/AL et C#/.NET, participe aux intégrations et prépare la migration de Dynamics NAV vers Business Central.</p><p>J’ai auparavant été <strong>assistant chef de projet ERP</strong> en alternance de septembre 2024 à août 2026.</p></div></div></li>
       <li class="tl-item" data-rise data-reveal="left" style="--d:.12s"><span class="when"><time datetime="2024">2024</time><br/>à <time datetime="2026">2026</time></span><span class="dot" aria-hidden="true"></span><div class="tl-main"><img src="/portfolio-media/caac06d757bb3c135945.png" alt="" aria-hidden="true" width="240" height="136" loading="lazy" decoding="async"/><div><h3>Université de Haute-Alsace</h3><p>Master MIAGE.</p></div></div></li>
@@ -5456,7 +5477,7 @@ body #contact.scene{background:#fff;}
 <section class="scene contact" id="contact" data-scene="Contact">
   <div class="wrap">
     <div class="contact-head">
-      <h2 data-rise data-reveal="up">On reste en <em>contact</em>&nbsp;?</h2>
+      <h2 class="section-title" data-rise data-reveal="up"><svg class="section-title-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="3" fill="#0A66C2"/><path fill="#fff" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg><span class="section-title-text">On reste en <em>contact</em>&nbsp;?</span></h2>
     </div>
     <p class="sub" data-rise data-reveal="soft" style="--rd:.16s">Vous pouvez me contacter sur LinkedIn pour échanger sur les applications métier, le développement et l’automatisation.</p>
     <div class="contact-actions" data-reveal="up" style="--rd:.32s">
